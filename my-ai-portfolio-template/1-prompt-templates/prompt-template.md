@@ -4,7 +4,7 @@
 
 ## Weak prompt (before)
 ```
-paste the original prompt here
+EXPLAIN PHOTOSYNTHESIS
 ```
 
 ## Improved prompt (after)
@@ -21,7 +21,7 @@ FORMAT / AUDIENCE / TONE:
 |------|---------|-----------|--------|------|----------|
 | ChatGPT | before |  |  |  |  |
 | ChatGPT | after |  |  |  |  |
-| Gemini | before |  |  |  |  |
+| Gemini | before | 5 | 4 | 4 | 5 |
 | Gemini | after |  |  |  |  |
 | Claude | before |  |  |  |  |
 | Claude | after |  |  |  |  |

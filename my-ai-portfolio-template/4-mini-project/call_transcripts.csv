@@ -1,0 +1,251 @@
+call_id,agent_id,call_date,duration_sec,transcript,resolved
+CALL0001,AG005,10/16/2026,323,"Agent: Thank you for contacting support.
+Customer: Hi, I was charged twice for my monthly subscription. Can you check the extra payment?
+Agent: I checked your account and confirmed a duplicate charge. I have submitted a refund request, which should appear within five to seven business days.
+Customer: Okay, thank you for checking.
+Agent: Is there anything else I can help you with today?",Yes
+CALL0002,AG002,11/7/2026,527,"Agent: Hello, thank you for calling customer support.
+Customer: I cannot log in because I forgot my password. The reset link is not reaching my email.
+Agent: I verified the email address and sent a new password reset link. Please check your inbox and spam folder. The link will remain valid for thirty minutes.
+Customer: Okay, thank you for checking.
+Agent: Please let us know if you need any further assistance.",Yes
+CALL0003,AG004,10/15/2026,612,"Agent: Hello, thank you for calling customer support.
+Customer: My order was supposed to arrive yesterday, but the tracking page has not updated.
+Agent: I am sorry for the delay. The courier has not scanned the parcel at the local facility yet. I have raised a delivery investigation, and our team will update you within twenty-four hours.
+Customer: Okay, thank you for checking.
+Agent: Is there anything else I can help you with today?",No
+CALL0004,AG004,11/15/2026,653,"Agent: Thank you for contacting support.
+Customer: I returned the item last week, but I have not received my refund.
+Agent: The return was received at our warehouse yesterday. I have initiated the refund to your original payment method. It may take five to seven business days to reflect.
+Customer: That helps. Thank you.
+Agent: Is there anything else I can help you with today?",Yes
+CALL0005,AG005,11/21/2026,101,"Agent: Good morning. How may I help you today?
+Customer: The mobile app keeps crashing whenever I try to open the payment page.
+Agent: Thank you for explaining the issue. Please update the app and clear its cache. I have also logged a technical ticket for our support team to investigate the payment-page crash.
+Customer: I understand. Could you confirm the next steps?
+Agent: Is there anything else I can help you with today?",No
+CALL0006,AG006,10/18/2026,254,"Agent: Hello, thank you for calling customer support.
+Customer: Can I change the delivery address after placing my order?
+Agent: I checked the order status. It has already been handed to the courier, so the address cannot be changed from our side. I can share the courier contact details for a delivery request.
+Customer: I understand. Could you confirm the next steps?
+Agent: Please let us know if you need any further assistance.",No
+CALL0007,AG002,10/25/2026,194,"Agent: Hello, thank you for calling customer support.
+Customer: I want to cancel my order because I selected the wrong size.
+Agent: I have cancelled the order successfully before dispatch. You will receive a confirmation message shortly, and any prepaid amount will be refunded within the usual processing time.
+Customer: Okay, thank you for checking.
+Agent: Thank you for your patience and for calling us.",Yes
+CALL0008,AG005,11/21/2026,139,"Agent: Good morning. How may I help you today?
+Customer: Please explain why my plan renewed automatically this morning.
+Agent: Your plan has automatic renewal enabled. I have explained the renewal date and amount, and I can turn off auto-renewal if you would like.
+Customer: That helps. Thank you.
+Agent: Thank you for your patience and for calling us.",No
+CALL0009,AG002,11/29/2026,482,"Agent: Thank you for contacting support.
+Customer: I received an alert about a login from a device I do not recognize.
+Agent: For your security, I recommend changing your password immediately and signing out of all devices. I have escalated the alert to our account-security team.
+Customer: That helps. Thank you.
+Agent: Thank you for your patience and for calling us.",No
+CALL0010,AG006,11/6/2026,291,"Agent: Hello, thank you for calling customer support.
+Customer: The headphones I received are not working on the left side.
+Agent: I am sorry about that. I have checked the order details and started a replacement request. You will receive pickup instructions by SMS.
+Customer: I understand. Could you confirm the next steps?
+Agent: Please let us know if you need any further assistance.",Yes
+CALL0011,AG004,11/19/2026,391,"Agent: Thank you for contacting support.
+Customer: I was charged twice for my monthly subscription. Can you check the extra payment?
+Agent: I checked your account and confirmed a duplicate charge. I have submitted a refund request, which should appear within five to seven business days.
+Customer: Okay, thank you for checking.
+Agent: Is there anything else I can help you with today?",Yes
+CALL0012,AG007,10/18/2026,559,"Agent: Hello, thank you for calling customer support.
+Customer: I cannot log in because I forgot my password. The reset link is not reaching my email.
+Agent: I verified the email address and sent a new password reset link. Please check your inbox and spam folder. The link will remain valid for thirty minutes.
+Customer: Okay, thank you for checking.
+Agent: Is there anything else I can help you with today?",Yes
+CALL0013,AG006,10/23/2026,309,"Agent: Thank you for contacting support.
+Customer: My order was supposed to arrive yesterday, but the tracking page has not updated.
+Agent: I am sorry for the delay. The courier has not scanned the parcel at the local facility yet. I have raised a delivery investigation, and our team will update you within twenty-four hours.
+Customer: Okay, thank you for checking.
+Agent: Thank you for your patience and for calling us.",No
+CALL0014,AG002,11/8/2026,270,"Agent: Thank you for contacting support.
+Customer: I returned the item last week, but I have not received my refund.
+Agent: The return was received at our warehouse yesterday. I have initiated the refund to your original payment method. It may take five to seven business days to reflect.
+Customer: That helps. Thank you.
+Agent: Thank you for your patience and for calling us.",Yes
+CALL0015,AG003,10/30/2026,483,"Agent: Thank you for contacting support.
+Customer: The mobile app keeps crashing whenever Hi, I try to open the payment page.
+Agent: Thank you for explaining the issue. Please update the app and clear its cache. I have also logged a technical ticket for our support team to investigate the payment-page crash.
+Customer: Okay, thank you for checking.
+Agent: Please let us know if you need any further assistance.",No
+CALL0016,AG004,11/13/2026,427,"Agent: Good morning. How may I help you today?
+Customer: Can I change the delivery address after placing my order?
+Agent: I checked the order status. It has already been handed to the courier, so the address cannot be changed from our side. I can share the courier contact details for a delivery request.
+Customer: That helps. Thank you.
+Agent: Please let us know if you need any further assistance.",No
+CALL0017,AG006,10/26/2026,369,"Agent: Hello, thank you for calling customer support.
+Customer: I want to cancel my order because I selected the wrong size.
+Agent: I have cancelled the order successfully before dispatch. You will receive a confirmation message shortly, and any prepaid amount will be refunded within the usual processing time.
+Customer: Okay, thank you for checking.
+Agent: Is there anything else I can help you with today?",Yes
+CALL0018,AG006,10/14/2026,606,"Agent: Hello, thank you for calling customer support.
+Customer: Please explain why my plan renewed automatically this morning.
+Agent: Your plan has automatic renewal enabled. I have explained the renewal date and amount, and I can turn off auto-renewal if you would like.
+Customer: That helps. Thank you.
+Agent: Is there anything else I can help you with today?",No
+CALL0019,AG003,10/17/2026,237,"Agent: Good morning. How may I help you today?
+Customer: I received an alert about a login from a device I do not recognize.
+Agent: For your security, I recommend changing your password immediately and signing out of all devices. I have escalated the alert to our account-security team.
+Customer: I understand. Could you confirm the next steps?
+Agent: Please let us know if you need any further assistance.",No
+CALL0020,AG005,11/17/2026,693,"Agent: Hello, thank you for calling customer support.
+Customer: The headphones I received are not working on the left side.
+Agent: I am sorry about that. I have checked the order details and started a replacement request. You will receive pickup instructions by SMS.
+Customer: That helps. Thank you.
+Agent: Please let us know if you need any further assistance.",Yes
+CALL0021,AG006,10/15/2026,236,"Agent: Good morning. How may I help you today?
+Customer: I was charged twice for my monthly subscription. Can you check the extra payment?
+Agent: I checked your account and confirmed a duplicate charge. I have submitted a refund request, which should appear within five to seven business days.
+Customer: I understand. Could you confirm the next steps?
+Agent: Please let us know if you need any further assistance.",Yes
+CALL0022,AG001,11/25/2026,207,"Agent: Thank you for contacting support.
+Customer: Hi, I cannot log in because I forgot my password. The reset link is not reaching my email.
+Agent: I verified the email address and sent a new password reset link. Please check your inbox and spam folder. The link will remain valid for thirty minutes.
+Customer: Okay, thank you for checking.
+Agent: Thank you for your patience and for calling us.",Yes
+CALL0023,AG007,11/8/2026,160,"Agent: Hello, thank you for calling customer support.
+Customer: My order was supposed to arrive yesterday, but the tracking page has not updated.
+Agent: I am sorry for the delay. The courier has not scanned the parcel at the local facility yet. I have raised a delivery investigation, and our team will update you within twenty-four hours.
+Customer: Okay, thank you for checking.
+Agent: Please let us know if you need any further assistance.",No
+CALL0024,AG008,11/3/2026,352,"Agent: Good morning. How may I help you today?
+Customer: I returned the item last week, but I have not received my refund.
+Agent: The return was received at our warehouse yesterday. I have initiated the refund to your original payment method. It may take five to seven business days to reflect.
+Customer: That helps. Thank you.
+Agent: Thank you for your patience and for calling us.",Yes
+CALL0025,AG002,11/13/2026,644,"Agent: Thank you for contacting support.
+Customer: The mobile app keeps crashing whenever I try to open the payment page.
+Agent: Thank you for explaining the issue. Please update the app and clear its cache. I have also logged a technical ticket for our support team to investigate the payment-page crash.
+Customer: That helps. Thank you.
+Agent: Is there anything else I can help you with today?",No
+CALL0026,AG002,10/19/2026,540,"Agent: Good morning. How may I help you today?
+Customer: Can I change the delivery address after placing my order?
+Agent: I checked the order status. It has already been handed to the courier, so the address cannot be changed from our side. I can share the courier contact details for a delivery request.
+Customer: I understand. Could you confirm the next steps?
+Agent: Please let us know if you need any further assistance.",No
+CALL0027,AG005,11/2/2026,277,"Agent: Hello, thank you for calling customer support.
+Customer: I want to cancel my order because I selected the wrong size.
+Agent: I have cancelled the order successfully before dispatch. You will receive a confirmation message shortly, and any prepaid amount will be refunded within the usual processing time.
+Customer: Okay, thank you for checking.
+Agent: Thank you for your patience and for calling us.",Yes
+CALL0028,AG005,11/23/2026,614,"Agent: Thank you for contacting support.
+Customer: Please explain why my plan renewed automatically this morning.
+Agent: Your plan has automatic renewal enabled. I have explained the renewal date and amount, and I can turn off auto-renewal if you would like.
+Customer: That helps. Thank you.
+Agent: Is there anything else I can help you with today?",No
+CALL0029,AG006,11/18/2026,260,"Agent: Thank you for contacting support.
+Customer: Hi, I received an alert about a login from a device I do not recognize.
+Agent: For your security, I recommend changing your password immediately and signing out of all devices. I have escalated the alert to our account-security team.
+Customer: Okay, thank you for checking.
+Agent: Is there anything else I can help you with today?",No
+CALL0030,AG006,11/1/2026,114,"Agent: Thank you for contacting support.
+Customer: The headphones I received are not working on the left side.
+Agent: I am sorry about that. I have checked the order details and started a replacement request. You will receive pickup instructions by SMS.
+Customer: Okay, thank you for checking.
+Agent: Please let us know if you need any further assistance.",Yes
+CALL0031,AG004,10/4/2026,341,"Agent: Hello, thank you for calling customer support.
+Customer: I was charged twice for my monthly subscription. Can you check the extra payment?
+Agent: I checked your account and confirmed a duplicate charge. I have submitted a refund request, which should appear within five to seven business days.
+Customer: I understand. Could you confirm the next steps?
+Agent: Thank you for your patience and for calling us.",Yes
+CALL0032,AG008,11/22/2026,165,"Agent: Thank you for contacting support.
+Customer: I cannot log in because I forgot my password. The reset link is not reaching my email.
+Agent: I verified the email address and sent a new password reset link. Please check your inbox and spam folder. The link will remain valid for thirty minutes.
+Customer: Okay, thank you for checking.
+Agent: Is there anything else I can help you with today?",Yes
+CALL0033,AG008,11/30/2026,657,"Agent: Thank you for contacting support.
+Customer: My order was supposed to arrive yesterday, but the tracking page has not updated.
+Agent: I am sorry for the delay. The courier has not scanned the parcel at the local facility yet. I have raised a delivery investigation, and our team will update you within twenty-four hours.
+Customer: Okay, thank you for checking.
+Agent: Is there anything else I can help you with today?",No
+CALL0034,AG007,10/14/2026,647,"Agent: Hello, thank you for calling customer support.
+Customer: I returned the item last week, but I have not received my refund.
+Agent: The return was received at our warehouse yesterday. I have initiated the refund to your original payment method. It may take five to seven business days to reflect.
+Customer: That helps. Thank you.
+Agent: Thank you for your patience and for calling us.",Yes
+CALL0035,AG005,10/26/2026,477,"Agent: Thank you for contacting support.
+Customer: The mobile app keeps crashing whenever I try to open the payment page.
+Agent: Thank you for explaining the issue. Please update the app and clear its cache. I have also logged a technical ticket for our support team to investigate the payment-page crash.
+Customer: Okay, thank you for checking.
+Agent: Please let us know if you need any further assistance.",No
+CALL0036,AG002,10/16/2026,325,"Agent: Good morning. How may I help you today?
+Customer: Can Hi, I change the delivery address after placing my order?
+Agent: I checked the order status. It has already been handed to the courier, so the address cannot be changed from our side. I can share the courier contact details for a delivery request.
+Customer: I understand. Could you confirm the next steps?
+Agent: Please let us know if you need any further assistance.",No
+CALL0037,AG004,11/7/2026,320,"Agent: Hello, thank you for calling customer support.
+Customer: I want to cancel my order because I selected the wrong size.
+Agent: I have cancelled the order successfully before dispatch. You will receive a confirmation message shortly, and any prepaid amount will be refunded within the usual processing time.
+Customer: Okay, thank you for checking.
+Agent: Thank you for your patience and for calling us.",Yes
+CALL0038,AG001,10/15/2026,164,"Agent: Hello, thank you for calling customer support.
+Customer: Please explain why my plan renewed automatically this morning.
+Agent: Your plan has automatic renewal enabled. I have explained the renewal date and amount, and I can turn off auto-renewal if you would like.
+Customer: That helps. Thank you.
+Agent: Is there anything else I can help you with today?",No
+CALL0039,AG004,10/18/2026,592,"Agent: Hello, thank you for calling customer support.
+Customer: I received an alert about a login from a device I do not recognize.
+Agent: For your security, I recommend changing your password immediately and signing out of all devices. I have escalated the alert to our account-security team.
+Customer: Okay, thank you for checking.
+Agent: Thank you for your patience and for calling us.",No
+CALL0040,AG008,10/16/2026,579,"Agent: Hello, thank you for calling customer support.
+Customer: The headphones I received are not working on the left side.
+Agent: I am sorry about that. I have checked the order details and started a replacement request. You will receive pickup instructions by SMS.
+Customer: Okay, thank you for checking.
+Agent: Please let us know if you need any further assistance.",Yes
+CALL0041,AG002,11/12/2026,536,"Agent: Good morning. How may I help you today?
+Customer: I was charged twice for my monthly subscription. Can you check the extra payment?
+Agent: I checked your account and confirmed a duplicate charge. I have submitted a refund request, which should appear within five to seven business days.
+Customer: Okay, thank you for checking.
+Agent: Is there anything else I can help you with today?",Yes
+CALL0042,AG008,11/25/2026,150,"Agent: Good morning. How may I help you today?
+Customer: I cannot log in because I forgot my password. The reset link is not reaching my email.
+Agent: I verified the email address and sent a new password reset link. Please check your inbox and spam folder. The link will remain valid for thirty minutes.
+Customer: I understand. Could you confirm the next steps?
+Agent: Thank you for your patience and for calling us.",Yes
+CALL0043,AG002,10/4/2026,507,"Agent: Thank you for contacting support.
+Customer: My order was supposed to arrive yesterday, but the tracking page has not updated.
+Agent: I am sorry for the delay. The courier has not scanned the parcel at the local facility yet. I have raised a delivery investigation, and our team will update you within twenty-four hours.
+Customer: That helps. Thank you.
+Agent: Please let us know if you need any further assistance.",No
+CALL0044,AG004,10/13/2026,289,"Agent: Thank you for contacting support.
+Customer: I returned the item last week, but I have not received my refund.
+Agent: The return was received at our warehouse yesterday. I have initiated the refund to your original payment method. It may take five to seven business days to reflect.
+Customer: Okay, thank you for checking.
+Agent: Thank you for your patience and for calling us.",Yes
+CALL0045,AG007,10/12/2026,380,"Agent: Thank you for contacting support.
+Customer: The mobile app keeps crashing whenever I try to open the payment page.
+Agent: Thank you for explaining the issue. Please update the app and clear its cache. I have also logged a technical ticket for our support team to investigate the payment-page crash.
+Customer: Okay, thank you for checking.
+Agent: Thank you for your patience and for calling us.",No
+CALL0046,AG008,11/21/2026,658,"Agent: Good morning. How may I help you today?
+Customer: Can I change the delivery address after placing my order?
+Agent: I checked the order status. It has already been handed to the courier, so the address cannot be changed from our side. I can share the courier contact details for a delivery request.
+Customer: Okay, thank you for checking.
+Agent: Is there anything else I can help you with today?",No
+CALL0047,AG001,10/6/2026,337,"Agent: Hello, thank you for calling customer support.
+Customer: I want to cancel my order because I selected the wrong size.
+Agent: I have cancelled the order successfully before dispatch. You will receive a confirmation message shortly, and any prepaid amount will be refunded within the usual processing time.
+Customer: That helps. Thank you.
+Agent: Is there anything else I can help you with today?",Yes
+CALL0048,AG008,10/14/2026,505,"Agent: Hello, thank you for calling customer support.
+Customer: Please explain why my plan renewed automatically this morning.
+Agent: Your plan has automatic renewal enabled. I have explained the renewal date and amount, and I can turn off auto-renewal if you would like.
+Customer: I understand. Could you confirm the next steps?
+Agent: Thank you for your patience and for calling us.",No
+CALL0049,AG001,10/25/2026,366,"Agent: Hello, thank you for calling customer support.
+Customer: I received an alert about a login from a device I do not recognize.
+Agent: For your security, I recommend changing your password immediately and signing out of all devices. I have escalated the alert to our account-security team.
+Customer: I understand. Could you confirm the next steps?
+Agent: Is there anything else I can help you with today?",No
+CALL0050,AG008,10/10/2026,289,"Agent: Good morning. How may I help you today?
+Customer: The headphones Hi, I received are not working on the left side.
+Agent: I am sorry about that. I have checked the order details and started a replacement request. You will receive pickup instructions by SMS.
+Customer: I understand. Could you confirm the next steps?
+Agent: Thank you for your patience and for calling us.",Yes

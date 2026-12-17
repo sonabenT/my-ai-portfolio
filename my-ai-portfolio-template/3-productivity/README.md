@@ -13,6 +13,7 @@ I developed this project using Python, Streamlit and Pandas.
 The source code and project documentation are available in my GitHub repository.
 
 GitHub: https://github.com/sonabenT/my-ai-portfolio
+Live Portfolio: https://my-ai-portfolio-2yxjs6xv4cjuqbhvffonjh.streamlit.app/
 
 Thank you for this learning opportunity.
 
